@@ -1,5 +1,5 @@
 # 🏦 Shadow Bank Risk Observatory
-## Daily Risk Report — December 23, 2026
+## Daily Risk Report — December 24, 2026
 
 ---
 
